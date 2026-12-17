@@ -72,8 +72,8 @@ Needs Python 3.10 or newer.
 **By hand (any OS):**
 
 ```bash
-git clone https://github.com/FabioEstanqueiro/Litematicalize.git
-cd Litematicalize
+git clone https://github.com/FabioEstanqueiro/Litematicalizer.git
+cd Litematicalizer
 python -m venv .venv
 .venv\Scripts\activate        # macOS/Linux: source .venv/bin/activate
 pip install -e .              # add [formats] for .dae, [desktop] for the native window
