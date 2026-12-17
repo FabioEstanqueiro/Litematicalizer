@@ -6,18 +6,20 @@ Litematicalizer turns any 3D model into a [Litematica](https://www.curseforge.co
 
 Everything runs on your own computer. Nothing is uploaded.
 
+**[⬇ Download the latest version](https://github.com/FabioEstanqueiro/Litematicalizer/releases/latest)** · Windows 10/11 installer, no admin rights needed.
+
 **Contents:** [Install](#install) · [Using the app](#using-the-app) · [Getting it into Minecraft](#getting-it-into-minecraft) · [Troubleshooting](#troubleshooting) · [Run from source](#run-from-source) · [Build the exe and installer](#build-the-exe-and-the-installer) · [Command line](#command-line) · [How it works](#how-it-works-details)
 
 ## Install
 
-**Windows (recommended):** run `Litematicalizer-Setup-<version>.exe`.
+**Windows (recommended):** download `Litematicalizer-Setup-<version>.exe` from the [latest release](https://github.com/FabioEstanqueiro/Litematicalizer/releases/latest) (under **Assets**).
 
 1. Double-click the installer. It doesn't need admin rights.
 2. Windows may say the app is from an unknown publisher, because it isn't code-signed. Click **More info**, then **Run anyway**.
 3. Pick whether you want a desktop icon, then click **Install**. Litematicalizer is added to the Start menu.
 4. To remove it later, use **Settings → Apps → Installed apps → Litematicalizer → Uninstall**.
 
-Don't have the installer? Build it yourself with `build-installer.bat` (see [below](#build-the-exe-and-the-installer)), or run the app from source.
+All versions are on the [Releases page](https://github.com/FabioEstanqueiro/Litematicalizer/releases). You can also build the installer yourself with `build-installer.bat` (see [below](#build-the-exe-and-the-installer)), or run the app from source.
 
 **What you need:**
 
