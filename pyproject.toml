@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "litematicalizer"
+version = "0.7.0"
+description = "Turn 3D models into Litematica schematics built from Minecraft blocks"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "trimesh>=4.0",
+    "pillow>=10.0",
+    "nbtlib>=2.0",
+]
+
+[project.optional-dependencies]
+formats = ["pycollada", "lxml", "networkx"]
+desktop = ["pywebview>=5"]  # the app in its own window (Litematicalizer.exe)
+dev = ["pytest"]
+
+[project.scripts]
+litematicalizer = "litematicalizer.cli:main"
+
+litematicalizer-app = "litematicalizer.web.server:main"
+
+[tool.setuptools.packages.find]
+include = ["litematicalizer*"]
+
+[tool.setuptools.package-data]
+litematicalizer = ["data/*.json", "web/static/*", "web/static/vendor/*", "web/static/vendor/addons/*/*"]

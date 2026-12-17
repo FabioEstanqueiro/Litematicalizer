@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Litematicalizer</title>
+<link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+<link rel="alternate icon" type="image/png" href="/static/favicon.png">
+<link rel="stylesheet" href="/static/style.css">
+<script type="importmap">
+{ "imports": {
+    "three": "/static/vendor/three.module.js",
+    "three/addons/": "/static/vendor/addons/"
+} }
+</script>
+</head>
+<body>
+<aside id="sidebar">
+  <header>
+    <img class="logo" src="/static/logo.svg" alt="" width="34" height="34">
+    <h1>Litematicalizer</h1>
+    <span id="version" class="muted"></span>
+  </header>
+
+  <section>
+    <div id="drop">
+      <input id="file" type="file" multiple hidden>
+      <input id="folder" type="file" webkitdirectory multiple hidden>
+      <input id="tex-folder" type="file" webkitdirectory multiple hidden>
+      <strong>Drop a model, its whole folder, or a .zip here</strong>
+      <span class="muted">Textures in other folders are found automatically.</span>
+      <div class="row center">
+        <button id="pick-files" type="button">Choose files</button>
+        <button id="pick-folder" type="button">Choose folder</button>
+      </div>
+      <span id="formats" class="muted small"></span>
+    </div>
+    <div id="model-info" class="muted small"></div>
+    <div id="tex-warning" class="warn small" hidden>
+      <span id="tex-warning-text"></span>
+      <button id="add-textures" type="button">Add textures folder</button>
+    </div>
+  </section>
+
+  <section class="grid2">
+    <label>Size (blocks)
+      <div class="row"><input id="size-range" type="range" min="8" max="256" value="64"><input id="size" type="number" min="1" max="1024" value="64"></div>
+    </label>
+    <label>Size applies to
+      <select id="axis"><option value="max">Longest side</option><option value="y">Height</option><option value="x">Width (x)</option><option value="z">Depth (z)</option></select>
+    </label>
+    <label>Model up axis
+      <select id="up"><option>y</option><option>z</option><option>x</option><option>-y</option><option>-z</option><option>-x</option></select>
+    </label>
+    <label>Inside
+      <select id="fill"><option value="none">Hollow</option><option value="match">Fill, matching colours</option><option value="custom">Fill with a block...</option></select>
+      <input id="fill-block" type="text" placeholder="e.g. stone" hidden>
+    </label>
+  </section>
+
+  <section>
+    <label>Smooth edges with</label>
+    <div class="row shapes">
+      <label class="check"><input id="shape-slab" type="checkbox" checked> Slabs</label>
+      <label class="check"><input id="shape-stairs" type="checkbox" checked> Stairs</label>
+      <label class="check" title="Wooden shelves as thin vertical panels on upright surfaces"><input id="shape-shelf" type="checkbox" checked> Shelves</label>
+      <label class="check" title="Trapdoors for thin free-standing plates and fins"><input id="shape-trapdoor" type="checkbox" checked> Trapdoors</label>
+      <label class="check" title="Fence posts for thin poles at least 2 blocks tall (antennas, masts, rails)"><input id="shape-fence" type="checkbox" checked> Fences</label>
+      <label class="check" title="Buttons for tiny bumps on a surface"><input id="shape-button" type="checkbox" checked> Buttons</label>
+      <label class="check" title="Wall posts for thin poles at least 2 blocks tall"><input id="shape-wall" type="checkbox"> Walls (thin poles)</label>
+    </div>
+  </section>
+
+  <section>
+    <label>Block colours from
+      <select id="palette"></select>
+    </label>
+    <label class="check"><input id="gravity" type="checkbox"> Allow falling blocks (sand, gravel, concrete powder)</label>
+    <label class="check"><input id="unstable" type="checkbox" checked> Allow blocks that change over time</label>
+    <label>Never use blocks matching <span class="muted small">(comma separated, e.g. _ore, glazed; =stone for exactly one block. Or click × in the block list)</span>
+      <input id="exclude" type="text">
+    </label>
+  </section>
+
+  <section class="actions">
+    <button id="convert" class="primary" disabled>Convert</button>
+    <label class="check"><input id="auto" type="checkbox" checked> Update when settings change</label>
+  </section>
+
+  <section id="result" hidden>
+    <div id="stats"></div>
+    <div class="actions">
+      <a id="download" class="button primary">Download .litematic</a>
+    </div>
+    <div id="save-row" class="row" hidden>
+      <select id="save-folder"></select><button id="save">Save there</button>
+    </div>
+    <div id="save-msg" class="muted small"></div>
+    <h3>Blocks used</h3>
+    <ol id="counts"></ol>
+  </section>
+
+  <details id="log-box">
+    <summary>Log</summary>
+    <pre id="log"></pre>
+  </details>
+</aside>
+
+<main>
+  <div class="views">
+    <div class="view">
+      <div class="view-title">3D model</div>
+      <div id="model-view" class="canvas-host"><div class="placeholder">Open a model to see it here</div></div>
+    </div>
+    <div class="view">
+      <div class="view-title">Minecraft blocks <span id="dims" class="muted"></span></div>
+      <div id="voxel-view" class="canvas-host"><div class="placeholder">The block version appears here</div></div>
+    </div>
+  </div>
+  <div class="toolbar">
+    <label class="check"><input id="link" type="checkbox" checked> Link cameras</label>
+    <label class="check"><input id="textures" type="checkbox" checked> Block textures</label>
+    <label class="check"><input id="gridlines" type="checkbox"> Grid</label>
+    <label class="layer">Show layers up to <input id="layer" type="range" min="0" max="64" value="64"> <span id="layer-val">all</span></label>
+    <span id="busy" hidden><span class="spinner"></span> <span id="busy-text">Working...</span></span>
+  </div>
+</main>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

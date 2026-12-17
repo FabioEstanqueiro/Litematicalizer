@@ -1,0 +1,6635 @@
+{
+ "source": "bundled (Minecraft 26.3 average colours)",
+ "data_version": null,
+ "blocks": [
+  {
+   "id": "minecraft:acacia_button",
+   "rgb": [
+    170,
+    91,
+    51
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:acacia_fence",
+   "rgb": [
+    170,
+    91,
+    51
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:acacia_log",
+   "rgb": [
+    125,
+    95,
+    79
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    157,
+    89,
+    57
+   ],
+   "side": [
+    105,
+    98,
+    88
+   ],
+   "bottom": [
+    157,
+    89,
+    57
+   ]
+  },
+  {
+   "id": "minecraft:acacia_planks",
+   "rgb": [
+    170,
+    91,
+    51
+   ]
+  },
+  {
+   "id": "minecraft:acacia_shelf",
+   "rgb": [
+    158,
+    86,
+    54
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:acacia_slab",
+   "rgb": [
+    170,
+    91,
+    51
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:acacia_stairs",
+   "rgb": [
+    170,
+    91,
+    51
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:acacia_trapdoor",
+   "rgb": [
+    160,
+    89,
+    54
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:acacia_wood",
+   "rgb": [
+    105,
+    98,
+    88
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:amethyst_block",
+   "rgb": [
+    140,
+    104,
+    194
+   ]
+  },
+  {
+   "id": "minecraft:ancient_debris",
+   "rgb": [
+    101,
+    74,
+    67
+   ],
+   "top": [
+    103,
+    80,
+    73
+   ],
+   "side": [
+    99,
+    71,
+    64
+   ],
+   "bottom": [
+    103,
+    80,
+    73
+   ]
+  },
+  {
+   "id": "minecraft:andesite",
+   "rgb": [
+    137,
+    137,
+    138
+   ]
+  },
+  {
+   "id": "minecraft:andesite_slab",
+   "rgb": [
+    137,
+    137,
+    138
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:andesite_stairs",
+   "rgb": [
+    137,
+    137,
+    138
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:andesite_wall",
+   "rgb": [
+    137,
+    137,
+    138
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:bamboo_block",
+   "rgb": [
+    135,
+    147,
+    61
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    145,
+    146,
+    67
+   ],
+   "side": [
+    130,
+    147,
+    59
+   ],
+   "bottom": [
+    145,
+    146,
+    67
+   ]
+  },
+  {
+   "id": "minecraft:bamboo_button",
+   "rgb": [
+    196,
+    175,
+    82
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:bamboo_mosaic",
+   "rgb": [
+    193,
+    172,
+    79
+   ]
+  },
+  {
+   "id": "minecraft:bamboo_mosaic_slab",
+   "rgb": [
+    193,
+    172,
+    79
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:bamboo_mosaic_stairs",
+   "rgb": [
+    193,
+    172,
+    79
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:bamboo_planks",
+   "rgb": [
+    196,
+    175,
+    82
+   ]
+  },
+  {
+   "id": "minecraft:bamboo_shelf",
+   "rgb": [
+    185,
+    166,
+    77
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:bamboo_slab",
+   "rgb": [
+    196,
+    175,
+    82
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:bamboo_stairs",
+   "rgb": [
+    196,
+    175,
+    82
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:bamboo_trapdoor",
+   "rgb": [
+    201,
+    181,
+    87
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:basalt",
+   "rgb": [
+    79,
+    79,
+    83
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    86,
+    86,
+    89
+   ],
+   "side": [
+    76,
+    75,
+    79
+   ],
+   "bottom": [
+    86,
+    86,
+    89
+   ]
+  },
+  {
+   "id": "minecraft:birch_button",
+   "rgb": [
+    194,
+    177,
+    122
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:birch_fence",
+   "rgb": [
+    194,
+    177,
+    122
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:birch_log",
+   "rgb": [
+    216,
+    211,
+    198
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    197,
+    184,
+    143
+   ],
+   "side": [
+    224,
+    223,
+    219
+   ],
+   "bottom": [
+    197,
+    184,
+    143
+   ]
+  },
+  {
+   "id": "minecraft:birch_planks",
+   "rgb": [
+    194,
+    177,
+    122
+   ]
+  },
+  {
+   "id": "minecraft:birch_shelf",
+   "rgb": [
+    177,
+    158,
+    108
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:birch_slab",
+   "rgb": [
+    194,
+    177,
+    122
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:birch_stairs",
+   "rgb": [
+    194,
+    177,
+    122
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:birch_trapdoor",
+   "rgb": [
+    212,
+    201,
+    169
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:birch_wood",
+   "rgb": [
+    224,
+    223,
+    219
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:black_concrete",
+   "rgb": [
+    8,
+    10,
+    15
+   ]
+  },
+  {
+   "id": "minecraft:black_concrete_powder",
+   "rgb": [
+    27,
+    28,
+    33
+   ]
+  },
+  {
+   "id": "minecraft:black_concrete_slab",
+   "rgb": [
+    8,
+    10,
+    15
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:black_concrete_stairs",
+   "rgb": [
+    8,
+    10,
+    15
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:black_glazed_terracotta",
+   "rgb": [
+    89,
+    33,
+    36
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:black_terracotta",
+   "rgb": [
+    37,
+    23,
+    16
+   ]
+  },
+  {
+   "id": "minecraft:black_wool",
+   "rgb": [
+    22,
+    22,
+    27
+   ]
+  },
+  {
+   "id": "minecraft:black_wool_slab",
+   "rgb": [
+    22,
+    22,
+    27
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:black_wool_stairs",
+   "rgb": [
+    22,
+    22,
+    27
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:blackstone",
+   "rgb": [
+    44,
+    39,
+    46
+   ],
+   "top": [
+    44,
+    39,
+    47
+   ],
+   "bottom": [
+    44,
+    39,
+    47
+   ]
+  },
+  {
+   "id": "minecraft:blackstone_slab",
+   "rgb": [
+    44,
+    39,
+    46
+   ],
+   "top": [
+    44,
+    39,
+    47
+   ],
+   "bottom": [
+    44,
+    39,
+    47
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:blackstone_stairs",
+   "rgb": [
+    44,
+    39,
+    46
+   ],
+   "top": [
+    44,
+    39,
+    47
+   ],
+   "bottom": [
+    44,
+    39,
+    47
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:blackstone_wall",
+   "rgb": [
+    44,
+    39,
+    46
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:blue_concrete",
+   "rgb": [
+    45,
+    47,
+    143
+   ]
+  },
+  {
+   "id": "minecraft:blue_concrete_powder",
+   "rgb": [
+    70,
+    74,
+    167
+   ]
+  },
+  {
+   "id": "minecraft:blue_concrete_slab",
+   "rgb": [
+    45,
+    47,
+    143
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:blue_concrete_stairs",
+   "rgb": [
+    45,
+    47,
+    143
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:blue_glazed_terracotta",
+   "rgb": [
+    50,
+    77,
+    153
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:blue_ice",
+   "rgb": [
+    117,
+    168,
+    253
+   ]
+  },
+  {
+   "id": "minecraft:blue_terracotta",
+   "rgb": [
+    74,
+    60,
+    91
+   ]
+  },
+  {
+   "id": "minecraft:blue_wool",
+   "rgb": [
+    53,
+    58,
+    158
+   ]
+  },
+  {
+   "id": "minecraft:blue_wool_slab",
+   "rgb": [
+    53,
+    58,
+    158
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:blue_wool_stairs",
+   "rgb": [
+    53,
+    58,
+    158
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:bone_block",
+   "rgb": [
+    223,
+    220,
+    199
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    210,
+    207,
+    181
+   ],
+   "side": [
+    229,
+    226,
+    208
+   ],
+   "bottom": [
+    210,
+    207,
+    181
+   ]
+  },
+  {
+   "id": "minecraft:bookshelf",
+   "rgb": [
+    145,
+    117,
+    79
+   ],
+   "top": [
+    165,
+    134,
+    81
+   ],
+   "side": [
+    134,
+    108,
+    78
+   ],
+   "bottom": [
+    165,
+    134,
+    81
+   ]
+  },
+  {
+   "id": "minecraft:brain_coral_block",
+   "rgb": [
+    209,
+    96,
+    161
+   ]
+  },
+  {
+   "id": "minecraft:brick_slab",
+   "rgb": [
+    153,
+    101,
+    89
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:brick_stairs",
+   "rgb": [
+    153,
+    101,
+    89
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:brick_wall",
+   "rgb": [
+    153,
+    101,
+    89
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:bricks",
+   "rgb": [
+    153,
+    101,
+    89
+   ]
+  },
+  {
+   "id": "minecraft:brown_concrete",
+   "rgb": [
+    96,
+    60,
+    32
+   ]
+  },
+  {
+   "id": "minecraft:brown_concrete_powder",
+   "rgb": [
+    126,
+    85,
+    54
+   ]
+  },
+  {
+   "id": "minecraft:brown_concrete_slab",
+   "rgb": [
+    96,
+    60,
+    32
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:brown_concrete_stairs",
+   "rgb": [
+    96,
+    60,
+    32
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:brown_glazed_terracotta",
+   "rgb": [
+    138,
+    110,
+    96
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:brown_terracotta",
+   "rgb": [
+    77,
+    51,
+    36
+   ]
+  },
+  {
+   "id": "minecraft:brown_wool",
+   "rgb": [
+    115,
+    72,
+    41
+   ]
+  },
+  {
+   "id": "minecraft:brown_wool_slab",
+   "rgb": [
+    115,
+    72,
+    41
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:brown_wool_stairs",
+   "rgb": [
+    115,
+    72,
+    41
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:bubble_coral_block",
+   "rgb": [
+    168,
+    29,
+    164
+   ]
+  },
+  {
+   "id": "minecraft:calcite",
+   "rgb": [
+    225,
+    226,
+    222
+   ]
+  },
+  {
+   "id": "minecraft:cartography_table",
+   "rgb": [
+    90,
+    72,
+    64
+   ],
+   "top": [
+    130,
+    119,
+    110
+   ],
+   "side": [
+    81,
+    60,
+    53
+   ],
+   "bottom": [
+    68,
+    44,
+    21
+   ]
+  },
+  {
+   "id": "minecraft:carved_pumpkin",
+   "rgb": [
+    195,
+    118,
+    28
+   ],
+   "properties": {
+    "facing": "east"
+   },
+   "top": [
+    201,
+    122,
+    29
+   ],
+   "side": [
+    192,
+    115,
+    27
+   ],
+   "bottom": [
+    201,
+    122,
+    29
+   ]
+  },
+  {
+   "id": "minecraft:cherry_button",
+   "rgb": [
+    227,
+    180,
+    174
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:cherry_fence",
+   "rgb": [
+    227,
+    180,
+    174
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:cherry_log",
+   "rgb": [
+    130,
+    98,
+    97
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    202,
+    157,
+    150
+   ],
+   "side": [
+    56,
+    34,
+    45
+   ],
+   "bottom": [
+    202,
+    157,
+    150
+   ]
+  },
+  {
+   "id": "minecraft:cherry_planks",
+   "rgb": [
+    227,
+    180,
+    174
+   ]
+  },
+  {
+   "id": "minecraft:cherry_shelf",
+   "rgb": [
+    203,
+    132,
+    132
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:cherry_slab",
+   "rgb": [
+    227,
+    180,
+    174
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:cherry_stairs",
+   "rgb": [
+    227,
+    180,
+    174
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:cherry_trapdoor",
+   "rgb": [
+    227,
+    180,
+    174
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:cherry_wood",
+   "rgb": [
+    56,
+    34,
+    45
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:chiseled_cinnabar",
+   "rgb": [
+    150,
+    58,
+    58
+   ]
+  },
+  {
+   "id": "minecraft:chiseled_copper",
+   "rgb": [
+    187,
+    103,
+    76
+   ]
+  },
+  {
+   "id": "minecraft:chiseled_deepslate",
+   "rgb": [
+    57,
+    57,
+    58
+   ]
+  },
+  {
+   "id": "minecraft:chiseled_nether_bricks",
+   "rgb": [
+    49,
+    24,
+    29
+   ]
+  },
+  {
+   "id": "minecraft:chiseled_polished_blackstone",
+   "rgb": [
+    57,
+    53,
+    62
+   ]
+  },
+  {
+   "id": "minecraft:chiseled_quartz_block",
+   "rgb": [
+    232,
+    227,
+    218
+   ]
+  },
+  {
+   "id": "minecraft:chiseled_red_sandstone",
+   "rgb": [
+    183,
+    98,
+    30
+   ],
+   "top": [
+    182,
+    98,
+    32
+   ],
+   "side": [
+    184,
+    98,
+    30
+   ],
+   "bottom": [
+    182,
+    98,
+    32
+   ]
+  },
+  {
+   "id": "minecraft:chiseled_resin_bricks",
+   "rgb": [
+    203,
+    91,
+    28
+   ]
+  },
+  {
+   "id": "minecraft:chiseled_sandstone",
+   "rgb": [
+    219,
+    208,
+    163
+   ],
+   "top": [
+    224,
+    214,
+    171
+   ],
+   "side": [
+    217,
+    204,
+    158
+   ],
+   "bottom": [
+    224,
+    214,
+    171
+   ]
+  },
+  {
+   "id": "minecraft:chiseled_stone_bricks",
+   "rgb": [
+    122,
+    121,
+    122
+   ]
+  },
+  {
+   "id": "minecraft:chiseled_sulfur",
+   "rgb": [
+    189,
+    174,
+    92
+   ]
+  },
+  {
+   "id": "minecraft:chiseled_tuff",
+   "rgb": [
+    94,
+    98,
+    91
+   ],
+   "top": [
+    97,
+    101,
+    94
+   ],
+   "side": [
+    92,
+    97,
+    90
+   ],
+   "bottom": [
+    97,
+    101,
+    94
+   ]
+  },
+  {
+   "id": "minecraft:chiseled_tuff_bricks",
+   "rgb": [
+    106,
+    109,
+    102
+   ],
+   "top": [
+    113,
+    115,
+    108
+   ],
+   "side": [
+    102,
+    105,
+    98
+   ],
+   "bottom": [
+    113,
+    115,
+    108
+   ]
+  },
+  {
+   "id": "minecraft:cinnabar",
+   "rgb": [
+    153,
+    84,
+    80
+   ]
+  },
+  {
+   "id": "minecraft:cinnabar_brick_slab",
+   "rgb": [
+    151,
+    58,
+    56
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:cinnabar_brick_stairs",
+   "rgb": [
+    151,
+    58,
+    56
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:cinnabar_brick_wall",
+   "rgb": [
+    151,
+    58,
+    56
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:cinnabar_bricks",
+   "rgb": [
+    151,
+    58,
+    56
+   ]
+  },
+  {
+   "id": "minecraft:cinnabar_slab",
+   "rgb": [
+    153,
+    84,
+    80
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:cinnabar_stairs",
+   "rgb": [
+    153,
+    84,
+    80
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:cinnabar_wall",
+   "rgb": [
+    153,
+    84,
+    80
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:clay",
+   "rgb": [
+    161,
+    167,
+    180
+   ]
+  },
+  {
+   "id": "minecraft:coal_block",
+   "rgb": [
+    18,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "minecraft:coal_ore",
+   "rgb": [
+    111,
+    111,
+    110
+   ]
+  },
+  {
+   "id": "minecraft:coarse_dirt",
+   "rgb": [
+    125,
+    90,
+    63
+   ]
+  },
+  {
+   "id": "minecraft:cobbled_deepslate",
+   "rgb": [
+    81,
+    81,
+    83
+   ]
+  },
+  {
+   "id": "minecraft:cobbled_deepslate_slab",
+   "rgb": [
+    81,
+    81,
+    83
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:cobbled_deepslate_stairs",
+   "rgb": [
+    81,
+    81,
+    83
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:cobbled_deepslate_wall",
+   "rgb": [
+    81,
+    81,
+    83
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:cobblestone",
+   "rgb": [
+    132,
+    132,
+    132
+   ]
+  },
+  {
+   "id": "minecraft:cobblestone_slab",
+   "rgb": [
+    132,
+    132,
+    132
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:cobblestone_stairs",
+   "rgb": [
+    132,
+    132,
+    132
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:cobblestone_wall",
+   "rgb": [
+    132,
+    132,
+    132
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:copper_block",
+   "rgb": [
+    194,
+    109,
+    82
+   ]
+  },
+  {
+   "id": "minecraft:copper_ore",
+   "rgb": [
+    130,
+    127,
+    122
+   ]
+  },
+  {
+   "id": "minecraft:copper_trapdoor",
+   "rgb": [
+    193,
+    108,
+    82
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:cracked_deepslate_bricks",
+   "rgb": [
+    69,
+    69,
+    70
+   ]
+  },
+  {
+   "id": "minecraft:cracked_deepslate_tiles",
+   "rgb": [
+    55,
+    55,
+    55
+   ]
+  },
+  {
+   "id": "minecraft:cracked_nether_bricks",
+   "rgb": [
+    43,
+    21,
+    25
+   ]
+  },
+  {
+   "id": "minecraft:cracked_polished_blackstone_bricks",
+   "rgb": [
+    47,
+    42,
+    50
+   ]
+  },
+  {
+   "id": "minecraft:cracked_stone_bricks",
+   "rgb": [
+    120,
+    119,
+    120
+   ]
+  },
+  {
+   "id": "minecraft:crafting_table",
+   "rgb": [
+    148,
+    118,
+    79
+   ],
+   "top": [
+    134,
+    83,
+    48
+   ],
+   "side": [
+    146,
+    121,
+    85
+   ],
+   "bottom": [
+    165,
+    134,
+    81
+   ]
+  },
+  {
+   "id": "minecraft:crimson_button",
+   "rgb": [
+    105,
+    50,
+    73
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:crimson_fence",
+   "rgb": [
+    105,
+    50,
+    73
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:crimson_hyphae",
+   "rgb": [
+    98,
+    29,
+    37
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:crimson_nylium",
+   "rgb": [
+    114,
+    35,
+    35
+   ],
+   "top": [
+    133,
+    38,
+    38
+   ],
+   "side": [
+    112,
+    32,
+    32
+   ],
+   "bottom": [
+    99,
+    40,
+    40
+   ]
+  },
+  {
+   "id": "minecraft:crimson_planks",
+   "rgb": [
+    105,
+    50,
+    73
+   ]
+  },
+  {
+   "id": "minecraft:crimson_shelf",
+   "rgb": [
+    131,
+    53,
+    84
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:crimson_slab",
+   "rgb": [
+    105,
+    50,
+    73
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:crimson_stairs",
+   "rgb": [
+    105,
+    50,
+    73
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:crimson_stem",
+   "rgb": [
+    105,
+    38,
+    53
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    116,
+    51,
+    74
+   ],
+   "side": [
+    98,
+    29,
+    37
+   ],
+   "bottom": [
+    116,
+    51,
+    74
+   ]
+  },
+  {
+   "id": "minecraft:crimson_trapdoor",
+   "rgb": [
+    108,
+    52,
+    74
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:crying_obsidian",
+   "rgb": [
+    49,
+    13,
+    92
+   ]
+  },
+  {
+   "id": "minecraft:cut_copper",
+   "rgb": [
+    193,
+    109,
+    83
+   ]
+  },
+  {
+   "id": "minecraft:cut_copper_slab",
+   "rgb": [
+    193,
+    109,
+    83
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:cut_copper_stairs",
+   "rgb": [
+    193,
+    109,
+    83
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:cut_red_sandstone",
+   "rgb": [
+    187,
+    101,
+    33
+   ],
+   "top": [
+    182,
+    98,
+    32
+   ],
+   "side": [
+    190,
+    103,
+    33
+   ],
+   "bottom": [
+    182,
+    98,
+    32
+   ]
+  },
+  {
+   "id": "minecraft:cut_red_sandstone_slab",
+   "rgb": [
+    187,
+    101,
+    33
+   ],
+   "top": [
+    182,
+    98,
+    32
+   ],
+   "side": [
+    190,
+    103,
+    33
+   ],
+   "bottom": [
+    182,
+    98,
+    32
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:cut_sandstone",
+   "rgb": [
+    220,
+    210,
+    165
+   ],
+   "top": [
+    224,
+    214,
+    171
+   ],
+   "side": [
+    218,
+    207,
+    162
+   ],
+   "bottom": [
+    224,
+    214,
+    171
+   ]
+  },
+  {
+   "id": "minecraft:cut_sandstone_slab",
+   "rgb": [
+    220,
+    210,
+    165
+   ],
+   "top": [
+    224,
+    214,
+    171
+   ],
+   "side": [
+    218,
+    207,
+    162
+   ],
+   "bottom": [
+    224,
+    214,
+    171
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:cyan_concrete",
+   "rgb": [
+    21,
+    119,
+    136
+   ]
+  },
+  {
+   "id": "minecraft:cyan_concrete_powder",
+   "rgb": [
+    37,
+    149,
+    157
+   ]
+  },
+  {
+   "id": "minecraft:cyan_concrete_slab",
+   "rgb": [
+    21,
+    119,
+    136
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:cyan_concrete_stairs",
+   "rgb": [
+    21,
+    119,
+    136
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:cyan_glazed_terracotta",
+   "rgb": [
+    79,
+    130,
+    136
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:cyan_terracotta",
+   "rgb": [
+    87,
+    91,
+    91
+   ]
+  },
+  {
+   "id": "minecraft:cyan_wool",
+   "rgb": [
+    21,
+    138,
+    145
+   ]
+  },
+  {
+   "id": "minecraft:cyan_wool_slab",
+   "rgb": [
+    21,
+    138,
+    145
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:cyan_wool_stairs",
+   "rgb": [
+    21,
+    138,
+    145
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:dark_oak_button",
+   "rgb": [
+    68,
+    44,
+    21
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:dark_oak_fence",
+   "rgb": [
+    68,
+    44,
+    21
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:dark_oak_log",
+   "rgb": [
+    64,
+    47,
+    25
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    69,
+    46,
+    23
+   ],
+   "side": [
+    62,
+    47,
+    27
+   ],
+   "bottom": [
+    69,
+    46,
+    23
+   ]
+  },
+  {
+   "id": "minecraft:dark_oak_planks",
+   "rgb": [
+    68,
+    44,
+    21
+   ]
+  },
+  {
+   "id": "minecraft:dark_oak_shelf",
+   "rgb": [
+    67,
+    52,
+    33
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:dark_oak_slab",
+   "rgb": [
+    68,
+    44,
+    21
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:dark_oak_stairs",
+   "rgb": [
+    68,
+    44,
+    21
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:dark_oak_trapdoor",
+   "rgb": [
+    78,
+    51,
+    24
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:dark_oak_wood",
+   "rgb": [
+    62,
+    47,
+    27
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:dark_prismarine",
+   "rgb": [
+    53,
+    95,
+    78
+   ]
+  },
+  {
+   "id": "minecraft:dark_prismarine_slab",
+   "rgb": [
+    53,
+    95,
+    78
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:dark_prismarine_stairs",
+   "rgb": [
+    53,
+    95,
+    78
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:dead_brain_coral_block",
+   "rgb": [
+    127,
+    120,
+    116
+   ]
+  },
+  {
+   "id": "minecraft:dead_bubble_coral_block",
+   "rgb": [
+    133,
+    125,
+    121
+   ]
+  },
+  {
+   "id": "minecraft:dead_fire_coral_block",
+   "rgb": [
+    133,
+    126,
+    121
+   ]
+  },
+  {
+   "id": "minecraft:dead_horn_coral_block",
+   "rgb": [
+    136,
+    129,
+    125
+   ]
+  },
+  {
+   "id": "minecraft:dead_tube_coral_block",
+   "rgb": [
+    133,
+    125,
+    122
+   ]
+  },
+  {
+   "id": "minecraft:deepslate",
+   "rgb": [
+    85,
+    85,
+    87
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    89,
+    89,
+    91
+   ],
+   "side": [
+    83,
+    83,
+    85
+   ],
+   "bottom": [
+    89,
+    89,
+    91
+   ]
+  },
+  {
+   "id": "minecraft:deepslate_brick_slab",
+   "rgb": [
+    75,
+    75,
+    75
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:deepslate_brick_stairs",
+   "rgb": [
+    75,
+    75,
+    75
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:deepslate_brick_wall",
+   "rgb": [
+    75,
+    75,
+    75
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:deepslate_bricks",
+   "rgb": [
+    75,
+    75,
+    75
+   ]
+  },
+  {
+   "id": "minecraft:deepslate_coal_ore",
+   "rgb": [
+    81,
+    81,
+    82
+   ]
+  },
+  {
+   "id": "minecraft:deepslate_copper_ore",
+   "rgb": [
+    102,
+    99,
+    93
+   ]
+  },
+  {
+   "id": "minecraft:deepslate_diamond_ore",
+   "rgb": [
+    91,
+    120,
+    119
+   ]
+  },
+  {
+   "id": "minecraft:deepslate_emerald_ore",
+   "rgb": [
+    90,
+    120,
+    97
+   ]
+  },
+  {
+   "id": "minecraft:deepslate_gold_ore",
+   "rgb": [
+    133,
+    115,
+    86
+   ]
+  },
+  {
+   "id": "minecraft:deepslate_iron_ore",
+   "rgb": [
+    118,
+    106,
+    99
+   ]
+  },
+  {
+   "id": "minecraft:deepslate_lapis_ore",
+   "rgb": [
+    87,
+    95,
+    128
+   ]
+  },
+  {
+   "id": "minecraft:deepslate_redstone_ore",
+   "rgb": [
+    121,
+    81,
+    82
+   ]
+  },
+  {
+   "id": "minecraft:deepslate_tile_slab",
+   "rgb": [
+    57,
+    57,
+    57
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:deepslate_tile_stairs",
+   "rgb": [
+    57,
+    57,
+    57
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:deepslate_tile_wall",
+   "rgb": [
+    57,
+    57,
+    57
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:deepslate_tiles",
+   "rgb": [
+    57,
+    57,
+    57
+   ]
+  },
+  {
+   "id": "minecraft:diamond_block",
+   "rgb": [
+    113,
+    238,
+    229
+   ]
+  },
+  {
+   "id": "minecraft:diamond_ore",
+   "rgb": [
+    126,
+    147,
+    146
+   ]
+  },
+  {
+   "id": "minecraft:diorite",
+   "rgb": [
+    193,
+    193,
+    193
+   ]
+  },
+  {
+   "id": "minecraft:diorite_slab",
+   "rgb": [
+    193,
+    193,
+    193
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:diorite_stairs",
+   "rgb": [
+    193,
+    193,
+    193
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:diorite_wall",
+   "rgb": [
+    193,
+    193,
+    193
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:dirt",
+   "rgb": [
+    138,
+    99,
+    70
+   ]
+  },
+  {
+   "id": "minecraft:dried_kelp_block",
+   "rgb": [
+    54,
+    61,
+    44
+   ],
+   "top": [
+    64,
+    69,
+    51
+   ],
+   "side": [
+    48,
+    56,
+    39
+   ],
+   "bottom": [
+    64,
+    69,
+    51
+   ]
+  },
+  {
+   "id": "minecraft:dripstone_block",
+   "rgb": [
+    136,
+    110,
+    94
+   ]
+  },
+  {
+   "id": "minecraft:emerald_block",
+   "rgb": [
+    57,
+    206,
+    99
+   ]
+  },
+  {
+   "id": "minecraft:emerald_ore",
+   "rgb": [
+    118,
+    143,
+    122
+   ]
+  },
+  {
+   "id": "minecraft:end_stone",
+   "rgb": [
+    220,
+    224,
+    159
+   ]
+  },
+  {
+   "id": "minecraft:end_stone_brick_slab",
+   "rgb": [
+    220,
+    226,
+    164
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:end_stone_brick_stairs",
+   "rgb": [
+    220,
+    226,
+    164
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:end_stone_brick_wall",
+   "rgb": [
+    220,
+    226,
+    164
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:end_stone_bricks",
+   "rgb": [
+    220,
+    226,
+    164
+   ]
+  },
+  {
+   "id": "minecraft:exposed_chiseled_copper",
+   "rgb": [
+    158,
+    120,
+    102
+   ]
+  },
+  {
+   "id": "minecraft:exposed_copper",
+   "rgb": [
+    164,
+    126,
+    105
+   ]
+  },
+  {
+   "id": "minecraft:exposed_copper_trapdoor",
+   "rgb": [
+    165,
+    126,
+    106
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:exposed_cut_copper",
+   "rgb": [
+    158,
+    123,
+    103
+   ]
+  },
+  {
+   "id": "minecraft:exposed_cut_copper_slab",
+   "rgb": [
+    158,
+    123,
+    103
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:exposed_cut_copper_stairs",
+   "rgb": [
+    158,
+    123,
+    103
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:fire_coral_block",
+   "rgb": [
+    167,
+    36,
+    47
+   ]
+  },
+  {
+   "id": "minecraft:fletching_table",
+   "rgb": [
+    192,
+    175,
+    134
+   ],
+   "top": [
+    200,
+    183,
+    140
+   ],
+   "side": [
+    190,
+    173,
+    136
+   ],
+   "bottom": [
+    194,
+    177,
+    122
+   ]
+  },
+  {
+   "id": "minecraft:gilded_blackstone",
+   "rgb": [
+    72,
+    56,
+    44
+   ]
+  },
+  {
+   "id": "minecraft:glowstone",
+   "rgb": [
+    184,
+    151,
+    111
+   ]
+  },
+  {
+   "id": "minecraft:gold_block",
+   "rgb": [
+    247,
+    211,
+    69
+   ]
+  },
+  {
+   "id": "minecraft:gold_ore",
+   "rgb": [
+    153,
+    139,
+    116
+   ]
+  },
+  {
+   "id": "minecraft:granite",
+   "rgb": [
+    152,
+    106,
+    89
+   ]
+  },
+  {
+   "id": "minecraft:granite_slab",
+   "rgb": [
+    152,
+    106,
+    89
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:granite_stairs",
+   "rgb": [
+    152,
+    106,
+    89
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:granite_wall",
+   "rgb": [
+    152,
+    106,
+    89
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:gravel",
+   "rgb": [
+    133,
+    129,
+    128
+   ]
+  },
+  {
+   "id": "minecraft:gray_concrete",
+   "rgb": [
+    55,
+    58,
+    62
+   ]
+  },
+  {
+   "id": "minecraft:gray_concrete_powder",
+   "rgb": [
+    77,
+    81,
+    85
+   ]
+  },
+  {
+   "id": "minecraft:gray_concrete_slab",
+   "rgb": [
+    55,
+    58,
+    62
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:gray_concrete_stairs",
+   "rgb": [
+    55,
+    58,
+    62
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:gray_glazed_terracotta",
+   "rgb": [
+    91,
+    98,
+    100
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:gray_terracotta",
+   "rgb": [
+    58,
+    42,
+    36
+   ]
+  },
+  {
+   "id": "minecraft:gray_wool",
+   "rgb": [
+    63,
+    69,
+    72
+   ]
+  },
+  {
+   "id": "minecraft:gray_wool_slab",
+   "rgb": [
+    63,
+    69,
+    72
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:gray_wool_stairs",
+   "rgb": [
+    63,
+    69,
+    72
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:green_concrete",
+   "rgb": [
+    73,
+    91,
+    36
+   ]
+  },
+  {
+   "id": "minecraft:green_concrete_powder",
+   "rgb": [
+    97,
+    120,
+    45
+   ]
+  },
+  {
+   "id": "minecraft:green_concrete_slab",
+   "rgb": [
+    73,
+    91,
+    36
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:green_concrete_stairs",
+   "rgb": [
+    73,
+    91,
+    36
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:green_glazed_terracotta",
+   "rgb": [
+    127,
+    149,
+    100
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:green_terracotta",
+   "rgb": [
+    76,
+    83,
+    42
+   ]
+  },
+  {
+   "id": "minecraft:green_wool",
+   "rgb": [
+    85,
+    110,
+    28
+   ]
+  },
+  {
+   "id": "minecraft:green_wool_slab",
+   "rgb": [
+    85,
+    110,
+    28
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:green_wool_stairs",
+   "rgb": [
+    85,
+    110,
+    28
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:hay_block",
+   "rgb": [
+    168,
+    141,
+    32
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    167,
+    141,
+    13
+   ],
+   "side": [
+    168,
+    141,
+    39
+   ],
+   "bottom": [
+    167,
+    141,
+    13
+   ]
+  },
+  {
+   "id": "minecraft:honeycomb_block",
+   "rgb": [
+    231,
+    155,
+    51
+   ]
+  },
+  {
+   "id": "minecraft:horn_coral_block",
+   "rgb": [
+    217,
+    203,
+    67
+   ]
+  },
+  {
+   "id": "minecraft:iron_block",
+   "rgb": [
+    221,
+    221,
+    221
+   ]
+  },
+  {
+   "id": "minecraft:iron_ore",
+   "rgb": [
+    140,
+    131,
+    125
+   ]
+  },
+  {
+   "id": "minecraft:iron_trapdoor",
+   "rgb": [
+    203,
+    203,
+    203
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:jack_o_lantern",
+   "rgb": [
+    203,
+    129,
+    40
+   ],
+   "properties": {
+    "facing": "east"
+   },
+   "top": [
+    201,
+    122,
+    29
+   ],
+   "side": [
+    204,
+    132,
+    44
+   ],
+   "bottom": [
+    201,
+    122,
+    29
+   ]
+  },
+  {
+   "id": "minecraft:jungle_button",
+   "rgb": [
+    164,
+    118,
+    84
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:jungle_fence",
+   "rgb": [
+    164,
+    118,
+    84
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:jungle_log",
+   "rgb": [
+    116,
+    87,
+    49
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    155,
+    113,
+    76
+   ],
+   "side": [
+    87,
+    69,
+    26
+   ],
+   "bottom": [
+    155,
+    113,
+    76
+   ]
+  },
+  {
+   "id": "minecraft:jungle_planks",
+   "rgb": [
+    164,
+    118,
+    84
+   ]
+  },
+  {
+   "id": "minecraft:jungle_shelf",
+   "rgb": [
+    157,
+    123,
+    76
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:jungle_slab",
+   "rgb": [
+    164,
+    118,
+    84
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:jungle_stairs",
+   "rgb": [
+    164,
+    118,
+    84
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:jungle_trapdoor",
+   "rgb": [
+    157,
+    114,
+    80
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:jungle_wood",
+   "rgb": [
+    87,
+    69,
+    26
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:lapis_block",
+   "rgb": [
+    31,
+    69,
+    141
+   ]
+  },
+  {
+   "id": "minecraft:lapis_ore",
+   "rgb": [
+    116,
+    122,
+    147
+   ]
+  },
+  {
+   "id": "minecraft:light_blue_concrete",
+   "rgb": [
+    36,
+    137,
+    199
+   ]
+  },
+  {
+   "id": "minecraft:light_blue_concrete_powder",
+   "rgb": [
+    75,
+    181,
+    214
+   ]
+  },
+  {
+   "id": "minecraft:light_blue_concrete_slab",
+   "rgb": [
+    36,
+    137,
+    199
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:light_blue_concrete_stairs",
+   "rgb": [
+    36,
+    137,
+    199
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:light_blue_glazed_terracotta",
+   "rgb": [
+    129,
+    180,
+    213
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:light_blue_terracotta",
+   "rgb": [
+    114,
+    109,
+    138
+   ]
+  },
+  {
+   "id": "minecraft:light_blue_wool",
+   "rgb": [
+    60,
+    176,
+    218
+   ]
+  },
+  {
+   "id": "minecraft:light_blue_wool_slab",
+   "rgb": [
+    60,
+    176,
+    218
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:light_blue_wool_stairs",
+   "rgb": [
+    60,
+    176,
+    218
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:light_gray_concrete",
+   "rgb": [
+    125,
+    125,
+    115
+   ]
+  },
+  {
+   "id": "minecraft:light_gray_concrete_powder",
+   "rgb": [
+    155,
+    155,
+    149
+   ]
+  },
+  {
+   "id": "minecraft:light_gray_concrete_slab",
+   "rgb": [
+    125,
+    125,
+    115
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:light_gray_concrete_stairs",
+   "rgb": [
+    125,
+    125,
+    115
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:light_gray_glazed_terracotta",
+   "rgb": [
+    160,
+    172,
+    174
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:light_gray_terracotta",
+   "rgb": [
+    135,
+    107,
+    98
+   ]
+  },
+  {
+   "id": "minecraft:light_gray_wool",
+   "rgb": [
+    142,
+    143,
+    135
+   ]
+  },
+  {
+   "id": "minecraft:light_gray_wool_slab",
+   "rgb": [
+    142,
+    143,
+    135
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:light_gray_wool_stairs",
+   "rgb": [
+    142,
+    143,
+    135
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:lime_concrete",
+   "rgb": [
+    94,
+    169,
+    25
+   ]
+  },
+  {
+   "id": "minecraft:lime_concrete_powder",
+   "rgb": [
+    126,
+    190,
+    42
+   ]
+  },
+  {
+   "id": "minecraft:lime_concrete_slab",
+   "rgb": [
+    94,
+    169,
+    25
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:lime_concrete_stairs",
+   "rgb": [
+    94,
+    169,
+    25
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:lime_glazed_terracotta",
+   "rgb": [
+    177,
+    200,
+    79
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:lime_terracotta",
+   "rgb": [
+    104,
+    118,
+    53
+   ]
+  },
+  {
+   "id": "minecraft:lime_wool",
+   "rgb": [
+    113,
+    186,
+    26
+   ]
+  },
+  {
+   "id": "minecraft:lime_wool_slab",
+   "rgb": [
+    113,
+    186,
+    26
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:lime_wool_stairs",
+   "rgb": [
+    113,
+    186,
+    26
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:loom",
+   "rgb": [
+    143,
+    111,
+    80
+   ],
+   "properties": {
+    "facing": "east"
+   },
+   "top": [
+    154,
+    131,
+    108
+   ],
+   "side": [
+    152,
+    114,
+    80
+   ],
+   "bottom": [
+    79,
+    62,
+    37
+   ]
+  },
+  {
+   "id": "minecraft:magenta_concrete",
+   "rgb": [
+    169,
+    48,
+    159
+   ]
+  },
+  {
+   "id": "minecraft:magenta_concrete_powder",
+   "rgb": [
+    193,
+    85,
+    185
+   ]
+  },
+  {
+   "id": "minecraft:magenta_concrete_slab",
+   "rgb": [
+    169,
+    48,
+    159
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:magenta_concrete_stairs",
+   "rgb": [
+    169,
+    48,
+    159
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:magenta_glazed_terracotta",
+   "rgb": [
+    210,
+    112,
+    193
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:magenta_terracotta",
+   "rgb": [
+    150,
+    88,
+    109
+   ]
+  },
+  {
+   "id": "minecraft:magenta_wool",
+   "rgb": [
+    190,
+    70,
+    181
+   ]
+  },
+  {
+   "id": "minecraft:magenta_wool_slab",
+   "rgb": [
+    190,
+    70,
+    181
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:magenta_wool_stairs",
+   "rgb": [
+    190,
+    70,
+    181
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:magma_block",
+   "rgb": [
+    162,
+    77,
+    35
+   ]
+  },
+  {
+   "id": "minecraft:mangrove_button",
+   "rgb": [
+    119,
+    56,
+    50
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:mangrove_fence",
+   "rgb": [
+    119,
+    56,
+    50
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:mangrove_log",
+   "rgb": [
+    92,
+    63,
+    42
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    104,
+    51,
+    43
+   ],
+   "side": [
+    85,
+    68,
+    41
+   ],
+   "bottom": [
+    104,
+    51,
+    43
+   ]
+  },
+  {
+   "id": "minecraft:mangrove_planks",
+   "rgb": [
+    119,
+    56,
+    50
+   ]
+  },
+  {
+   "id": "minecraft:mangrove_shelf",
+   "rgb": [
+    110,
+    47,
+    43
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:mangrove_slab",
+   "rgb": [
+    119,
+    56,
+    50
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:mangrove_stairs",
+   "rgb": [
+    119,
+    56,
+    50
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:mangrove_trapdoor",
+   "rgb": [
+    112,
+    50,
+    44
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:mangrove_wood",
+   "rgb": [
+    85,
+    68,
+    41
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:melon",
+   "rgb": [
+    123,
+    148,
+    30
+   ],
+   "top": [
+    120,
+    147,
+    31
+   ],
+   "side": [
+    124,
+    148,
+    30
+   ],
+   "bottom": [
+    120,
+    147,
+    31
+   ]
+  },
+  {
+   "id": "minecraft:moss_block",
+   "rgb": [
+    91,
+    111,
+    46
+   ]
+  },
+  {
+   "id": "minecraft:mossy_cobblestone",
+   "rgb": [
+    114,
+    121,
+    103
+   ]
+  },
+  {
+   "id": "minecraft:mossy_cobblestone_slab",
+   "rgb": [
+    114,
+    121,
+    103
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:mossy_cobblestone_stairs",
+   "rgb": [
+    114,
+    121,
+    103
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:mossy_cobblestone_wall",
+   "rgb": [
+    114,
+    121,
+    103
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:mossy_stone_brick_slab",
+   "rgb": [
+    118,
+    123,
+    110
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:mossy_stone_brick_stairs",
+   "rgb": [
+    118,
+    123,
+    110
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:mossy_stone_brick_wall",
+   "rgb": [
+    118,
+    123,
+    110
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:mossy_stone_bricks",
+   "rgb": [
+    118,
+    123,
+    110
+   ]
+  },
+  {
+   "id": "minecraft:mud",
+   "rgb": [
+    61,
+    58,
+    61
+   ]
+  },
+  {
+   "id": "minecraft:mud_brick_slab",
+   "rgb": [
+    139,
+    105,
+    80
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:mud_brick_stairs",
+   "rgb": [
+    139,
+    105,
+    80
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:mud_brick_wall",
+   "rgb": [
+    139,
+    105,
+    80
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:mud_bricks",
+   "rgb": [
+    139,
+    105,
+    80
+   ]
+  },
+  {
+   "id": "minecraft:muddy_mangrove_roots",
+   "rgb": [
+    70,
+    59,
+    49
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    71,
+    59,
+    47
+   ],
+   "side": [
+    70,
+    59,
+    50
+   ],
+   "bottom": [
+    71,
+    59,
+    47
+   ]
+  },
+  {
+   "id": "minecraft:mycelium",
+   "rgb": [
+    121,
+    94,
+    81
+   ],
+   "properties": {
+    "snowy": "false"
+   },
+   "top": [
+    112,
+    99,
+    102
+   ],
+   "side": [
+    119,
+    92,
+    78
+   ],
+   "bottom": [
+    138,
+    99,
+    70
+   ]
+  },
+  {
+   "id": "minecraft:nether_brick_fence",
+   "rgb": [
+    46,
+    23,
+    27
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:nether_brick_slab",
+   "rgb": [
+    46,
+    23,
+    27
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:nether_brick_stairs",
+   "rgb": [
+    46,
+    23,
+    27
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:nether_brick_wall",
+   "rgb": [
+    46,
+    23,
+    27
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:nether_bricks",
+   "rgb": [
+    46,
+    23,
+    27
+   ]
+  },
+  {
+   "id": "minecraft:nether_gold_ore",
+   "rgb": [
+    127,
+    78,
+    48
+   ]
+  },
+  {
+   "id": "minecraft:nether_quartz_ore",
+   "rgb": [
+    127,
+    90,
+    84
+   ]
+  },
+  {
+   "id": "minecraft:nether_wart_block",
+   "rgb": [
+    117,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "minecraft:netherite_block",
+   "rgb": [
+    68,
+    64,
+    66
+   ]
+  },
+  {
+   "id": "minecraft:netherrack",
+   "rgb": [
+    99,
+    40,
+    40
+   ]
+  },
+  {
+   "id": "minecraft:note_block",
+   "rgb": [
+    98,
+    63,
+    44
+   ]
+  },
+  {
+   "id": "minecraft:oak_button",
+   "rgb": [
+    165,
+    134,
+    81
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:oak_fence",
+   "rgb": [
+    165,
+    134,
+    81
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:oak_log",
+   "rgb": [
+    130,
+    103,
+    61
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    157,
+    126,
+    76
+   ],
+   "side": [
+    113,
+    88,
+    52
+   ],
+   "bottom": [
+    157,
+    126,
+    76
+   ]
+  },
+  {
+   "id": "minecraft:oak_planks",
+   "rgb": [
+    165,
+    134,
+    81
+   ]
+  },
+  {
+   "id": "minecraft:oak_shelf",
+   "rgb": [
+    149,
+    120,
+    70
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:oak_slab",
+   "rgb": [
+    165,
+    134,
+    81
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:oak_stairs",
+   "rgb": [
+    165,
+    134,
+    81
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:oak_trapdoor",
+   "rgb": [
+    131,
+    104,
+    60
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:oak_wood",
+   "rgb": [
+    113,
+    88,
+    52
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:obsidian",
+   "rgb": [
+    21,
+    14,
+    35
+   ]
+  },
+  {
+   "id": "minecraft:ochre_froglight",
+   "rgb": [
+    248,
+    239,
+    196
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    251,
+    246,
+    211
+   ],
+   "side": [
+    246,
+    235,
+    189
+   ],
+   "bottom": [
+    251,
+    246,
+    211
+   ]
+  },
+  {
+   "id": "minecraft:orange_concrete",
+   "rgb": [
+    224,
+    97,
+    1
+   ]
+  },
+  {
+   "id": "minecraft:orange_concrete_powder",
+   "rgb": [
+    227,
+    133,
+    34
+   ]
+  },
+  {
+   "id": "minecraft:orange_concrete_slab",
+   "rgb": [
+    224,
+    97,
+    1
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:orange_concrete_stairs",
+   "rgb": [
+    224,
+    97,
+    1
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:orange_glazed_terracotta",
+   "rgb": [
+    193,
+    154,
+    127
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:orange_terracotta",
+   "rgb": [
+    162,
+    84,
+    38
+   ]
+  },
+  {
+   "id": "minecraft:orange_wool",
+   "rgb": [
+    241,
+    119,
+    22
+   ]
+  },
+  {
+   "id": "minecraft:orange_wool_slab",
+   "rgb": [
+    241,
+    119,
+    22
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:orange_wool_stairs",
+   "rgb": [
+    241,
+    119,
+    22
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:oxidized_chiseled_copper",
+   "rgb": [
+    85,
+    165,
+    135
+   ]
+  },
+  {
+   "id": "minecraft:oxidized_copper",
+   "rgb": [
+    84,
+    165,
+    135
+   ]
+  },
+  {
+   "id": "minecraft:oxidized_copper_trapdoor",
+   "rgb": [
+    85,
+    164,
+    135
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:oxidized_cut_copper",
+   "rgb": [
+    82,
+    157,
+    129
+   ]
+  },
+  {
+   "id": "minecraft:oxidized_cut_copper_slab",
+   "rgb": [
+    82,
+    157,
+    129
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:oxidized_cut_copper_stairs",
+   "rgb": [
+    82,
+    157,
+    129
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:packed_ice",
+   "rgb": [
+    143,
+    180,
+    251
+   ]
+  },
+  {
+   "id": "minecraft:packed_mud",
+   "rgb": [
+    143,
+    107,
+    80
+   ]
+  },
+  {
+   "id": "minecraft:pale_moss_block",
+   "rgb": [
+    108,
+    114,
+    106
+   ]
+  },
+  {
+   "id": "minecraft:pale_oak_button",
+   "rgb": [
+    229,
+    219,
+    218
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:pale_oak_fence",
+   "rgb": [
+    229,
+    219,
+    218
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:pale_oak_log",
+   "rgb": [
+    145,
+    136,
+    135
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    209,
+    201,
+    200
+   ],
+   "side": [
+    90,
+    80,
+    77
+   ],
+   "bottom": [
+    209,
+    201,
+    200
+   ]
+  },
+  {
+   "id": "minecraft:pale_oak_planks",
+   "rgb": [
+    229,
+    219,
+    218
+   ]
+  },
+  {
+   "id": "minecraft:pale_oak_shelf",
+   "rgb": [
+    229,
+    219,
+    218
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:pale_oak_slab",
+   "rgb": [
+    229,
+    219,
+    218
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:pale_oak_stairs",
+   "rgb": [
+    229,
+    219,
+    218
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:pale_oak_trapdoor",
+   "rgb": [
+    233,
+    223,
+    222
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:pale_oak_wood",
+   "rgb": [
+    90,
+    80,
+    77
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:pearlescent_froglight",
+   "rgb": [
+    240,
+    232,
+    233
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    246,
+    241,
+    241
+   ],
+   "side": [
+    237,
+    228,
+    230
+   ],
+   "bottom": [
+    246,
+    241,
+    241
+   ]
+  },
+  {
+   "id": "minecraft:petrified_oak_slab",
+   "rgb": [
+    165,
+    134,
+    81
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:pink_concrete",
+   "rgb": [
+    214,
+    101,
+    143
+   ]
+  },
+  {
+   "id": "minecraft:pink_concrete_powder",
+   "rgb": [
+    229,
+    155,
+    182
+   ]
+  },
+  {
+   "id": "minecraft:pink_concrete_slab",
+   "rgb": [
+    214,
+    101,
+    143
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:pink_concrete_stairs",
+   "rgb": [
+    214,
+    101,
+    143
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:pink_glazed_terracotta",
+   "rgb": [
+    236,
+    158,
+    183
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:pink_terracotta",
+   "rgb": [
+    162,
+    78,
+    79
+   ]
+  },
+  {
+   "id": "minecraft:pink_wool",
+   "rgb": [
+    238,
+    144,
+    173
+   ]
+  },
+  {
+   "id": "minecraft:pink_wool_slab",
+   "rgb": [
+    238,
+    144,
+    173
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:pink_wool_stairs",
+   "rgb": [
+    238,
+    144,
+    173
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:podzol",
+   "rgb": [
+    125,
+    89,
+    59
+   ],
+   "properties": {
+    "snowy": "false"
+   },
+   "top": [
+    95,
+    65,
+    24
+   ],
+   "side": [
+    128,
+    92,
+    62
+   ],
+   "bottom": [
+    138,
+    99,
+    70
+   ]
+  },
+  {
+   "id": "minecraft:polished_andesite",
+   "rgb": [
+    135,
+    137,
+    136
+   ]
+  },
+  {
+   "id": "minecraft:polished_andesite_slab",
+   "rgb": [
+    135,
+    137,
+    136
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:polished_andesite_stairs",
+   "rgb": [
+    135,
+    137,
+    136
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:polished_basalt",
+   "rgb": [
+    96,
+    96,
+    97
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    103,
+    102,
+    104
+   ],
+   "side": [
+    92,
+    92,
+    94
+   ],
+   "bottom": [
+    103,
+    102,
+    104
+   ]
+  },
+  {
+   "id": "minecraft:polished_blackstone",
+   "rgb": [
+    55,
+    51,
+    60
+   ]
+  },
+  {
+   "id": "minecraft:polished_blackstone_brick_slab",
+   "rgb": [
+    51,
+    46,
+    55
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:polished_blackstone_brick_stairs",
+   "rgb": [
+    51,
+    46,
+    55
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:polished_blackstone_brick_wall",
+   "rgb": [
+    51,
+    46,
+    55
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:polished_blackstone_bricks",
+   "rgb": [
+    51,
+    46,
+    55
+   ]
+  },
+  {
+   "id": "minecraft:polished_blackstone_button",
+   "rgb": [
+    55,
+    51,
+    60
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:polished_blackstone_slab",
+   "rgb": [
+    55,
+    51,
+    60
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:polished_blackstone_stairs",
+   "rgb": [
+    55,
+    51,
+    60
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:polished_blackstone_wall",
+   "rgb": [
+    55,
+    51,
+    60
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:polished_cinnabar",
+   "rgb": [
+    155,
+    60,
+    57
+   ]
+  },
+  {
+   "id": "minecraft:polished_cinnabar_slab",
+   "rgb": [
+    155,
+    60,
+    57
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:polished_cinnabar_stairs",
+   "rgb": [
+    155,
+    60,
+    57
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:polished_cinnabar_wall",
+   "rgb": [
+    155,
+    60,
+    57
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:polished_deepslate",
+   "rgb": [
+    76,
+    76,
+    76
+   ]
+  },
+  {
+   "id": "minecraft:polished_deepslate_slab",
+   "rgb": [
+    76,
+    76,
+    76
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:polished_deepslate_stairs",
+   "rgb": [
+    76,
+    76,
+    76
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:polished_deepslate_wall",
+   "rgb": [
+    76,
+    76,
+    76
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:polished_diorite",
+   "rgb": [
+    197,
+    197,
+    198
+   ]
+  },
+  {
+   "id": "minecraft:polished_diorite_slab",
+   "rgb": [
+    197,
+    197,
+    198
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:polished_diorite_stairs",
+   "rgb": [
+    197,
+    197,
+    198
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:polished_granite",
+   "rgb": [
+    156,
+    109,
+    92
+   ]
+  },
+  {
+   "id": "minecraft:polished_granite_slab",
+   "rgb": [
+    156,
+    109,
+    92
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:polished_granite_stairs",
+   "rgb": [
+    156,
+    109,
+    92
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:polished_sulfur",
+   "rgb": [
+    189,
+    173,
+    92
+   ]
+  },
+  {
+   "id": "minecraft:polished_sulfur_slab",
+   "rgb": [
+    189,
+    173,
+    92
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:polished_sulfur_stairs",
+   "rgb": [
+    189,
+    173,
+    92
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:polished_sulfur_wall",
+   "rgb": [
+    189,
+    173,
+    92
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:polished_tuff",
+   "rgb": [
+    99,
+    105,
+    101
+   ]
+  },
+  {
+   "id": "minecraft:polished_tuff_slab",
+   "rgb": [
+    99,
+    105,
+    101
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:polished_tuff_stairs",
+   "rgb": [
+    99,
+    105,
+    101
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:polished_tuff_wall",
+   "rgb": [
+    99,
+    105,
+    101
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:poplar_button",
+   "rgb": [
+    151,
+    139,
+    128
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:poplar_fence",
+   "rgb": [
+    151,
+    139,
+    128
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:poplar_log",
+   "rgb": [
+    105,
+    91,
+    78
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    141,
+    128,
+    117
+   ],
+   "side": [
+    80,
+    61,
+    43
+   ],
+   "bottom": [
+    141,
+    128,
+    117
+   ]
+  },
+  {
+   "id": "minecraft:poplar_planks",
+   "rgb": [
+    151,
+    139,
+    128
+   ]
+  },
+  {
+   "id": "minecraft:poplar_shelf",
+   "rgb": [
+    150,
+    137,
+    127
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:poplar_slab",
+   "rgb": [
+    151,
+    139,
+    128
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:poplar_stairs",
+   "rgb": [
+    151,
+    139,
+    128
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:poplar_trapdoor",
+   "rgb": [
+    151,
+    139,
+    128
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:poplar_wood",
+   "rgb": [
+    80,
+    61,
+    43
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:potent_sulfur",
+   "rgb": [
+    211,
+    209,
+    98
+   ]
+  },
+  {
+   "id": "minecraft:prismarine",
+   "rgb": [
+    104,
+    165,
+    150
+   ]
+  },
+  {
+   "id": "minecraft:prismarine_brick_slab",
+   "rgb": [
+    102,
+    173,
+    161
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:prismarine_brick_stairs",
+   "rgb": [
+    102,
+    173,
+    161
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:prismarine_bricks",
+   "rgb": [
+    102,
+    173,
+    161
+   ]
+  },
+  {
+   "id": "minecraft:prismarine_slab",
+   "rgb": [
+    104,
+    165,
+    150
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:prismarine_stairs",
+   "rgb": [
+    104,
+    165,
+    150
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:prismarine_wall",
+   "rgb": [
+    104,
+    165,
+    150
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:pumpkin",
+   "rgb": [
+    200,
+    120,
+    28
+   ],
+   "top": [
+    201,
+    122,
+    29
+   ],
+   "side": [
+    199,
+    119,
+    28
+   ],
+   "bottom": [
+    201,
+    122,
+    29
+   ]
+  },
+  {
+   "id": "minecraft:purple_concrete",
+   "rgb": [
+    100,
+    32,
+    156
+   ]
+  },
+  {
+   "id": "minecraft:purple_concrete_powder",
+   "rgb": [
+    132,
+    56,
+    178
+   ]
+  },
+  {
+   "id": "minecraft:purple_concrete_slab",
+   "rgb": [
+    100,
+    32,
+    156
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:purple_concrete_stairs",
+   "rgb": [
+    100,
+    32,
+    156
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:purple_glazed_terracotta",
+   "rgb": [
+    118,
+    51,
+    165
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:purple_terracotta",
+   "rgb": [
+    118,
+    70,
+    86
+   ]
+  },
+  {
+   "id": "minecraft:purple_wool",
+   "rgb": [
+    123,
+    43,
+    173
+   ]
+  },
+  {
+   "id": "minecraft:purple_wool_slab",
+   "rgb": [
+    123,
+    43,
+    173
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:purple_wool_stairs",
+   "rgb": [
+    123,
+    43,
+    173
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:purpur_block",
+   "rgb": [
+    171,
+    128,
+    171
+   ]
+  },
+  {
+   "id": "minecraft:purpur_pillar",
+   "rgb": [
+    173,
+    131,
+    173
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    173,
+    130,
+    172
+   ],
+   "side": [
+    173,
+    132,
+    173
+   ],
+   "bottom": [
+    173,
+    130,
+    172
+   ]
+  },
+  {
+   "id": "minecraft:purpur_slab",
+   "rgb": [
+    171,
+    128,
+    171
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:purpur_stairs",
+   "rgb": [
+    171,
+    128,
+    171
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:quartz_block",
+   "rgb": [
+    236,
+    230,
+    223
+   ]
+  },
+  {
+   "id": "minecraft:quartz_bricks",
+   "rgb": [
+    235,
+    229,
+    222
+   ]
+  },
+  {
+   "id": "minecraft:quartz_pillar",
+   "rgb": [
+    235,
+    231,
+    224
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    235,
+    230,
+    223
+   ],
+   "side": [
+    236,
+    231,
+    224
+   ],
+   "bottom": [
+    235,
+    230,
+    223
+   ]
+  },
+  {
+   "id": "minecraft:quartz_slab",
+   "rgb": [
+    236,
+    230,
+    223
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:quartz_stairs",
+   "rgb": [
+    236,
+    230,
+    223
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:raw_copper_block",
+   "rgb": [
+    163,
+    109,
+    83
+   ]
+  },
+  {
+   "id": "minecraft:raw_gold_block",
+   "rgb": [
+    224,
+    177,
+    61
+   ]
+  },
+  {
+   "id": "minecraft:raw_iron_block",
+   "rgb": [
+    173,
+    142,
+    116
+   ]
+  },
+  {
+   "id": "minecraft:red_concrete",
+   "rgb": [
+    142,
+    33,
+    33
+   ]
+  },
+  {
+   "id": "minecraft:red_concrete_powder",
+   "rgb": [
+    169,
+    54,
+    51
+   ]
+  },
+  {
+   "id": "minecraft:red_concrete_slab",
+   "rgb": [
+    142,
+    33,
+    33
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:red_concrete_stairs",
+   "rgb": [
+    142,
+    33,
+    33
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:red_glazed_terracotta",
+   "rgb": [
+    184,
+    67,
+    59
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:red_nether_brick_slab",
+   "rgb": [
+    74,
+    8,
+    10
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:red_nether_brick_stairs",
+   "rgb": [
+    74,
+    8,
+    10
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:red_nether_brick_wall",
+   "rgb": [
+    74,
+    8,
+    10
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:red_nether_bricks",
+   "rgb": [
+    74,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "minecraft:red_sand",
+   "rgb": [
+    191,
+    103,
+    33
+   ]
+  },
+  {
+   "id": "minecraft:red_sandstone",
+   "rgb": [
+    187,
+    100,
+    31
+   ],
+   "top": [
+    182,
+    98,
+    32
+   ],
+   "side": [
+    188,
+    100,
+    31
+   ],
+   "bottom": [
+    187,
+    99,
+    30
+   ]
+  },
+  {
+   "id": "minecraft:red_sandstone_slab",
+   "rgb": [
+    187,
+    100,
+    31
+   ],
+   "top": [
+    182,
+    98,
+    32
+   ],
+   "side": [
+    188,
+    100,
+    31
+   ],
+   "bottom": [
+    187,
+    99,
+    30
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:red_sandstone_stairs",
+   "rgb": [
+    187,
+    100,
+    31
+   ],
+   "top": [
+    182,
+    98,
+    32
+   ],
+   "side": [
+    188,
+    100,
+    31
+   ],
+   "bottom": [
+    187,
+    99,
+    30
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:red_sandstone_wall",
+   "rgb": [
+    188,
+    100,
+    31
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:red_terracotta",
+   "rgb": [
+    143,
+    61,
+    47
+   ]
+  },
+  {
+   "id": "minecraft:red_wool",
+   "rgb": [
+    161,
+    40,
+    35
+   ]
+  },
+  {
+   "id": "minecraft:red_wool_slab",
+   "rgb": [
+    161,
+    40,
+    35
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:red_wool_stairs",
+   "rgb": [
+    161,
+    40,
+    35
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:redstone_block",
+   "rgb": [
+    182,
+    26,
+    5
+   ]
+  },
+  {
+   "id": "minecraft:redstone_ore",
+   "rgb": [
+    147,
+    117,
+    117
+   ]
+  },
+  {
+   "id": "minecraft:resin_block",
+   "rgb": [
+    219,
+    105,
+    30
+   ]
+  },
+  {
+   "id": "minecraft:resin_brick_slab",
+   "rgb": [
+    208,
+    95,
+    28
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:resin_brick_stairs",
+   "rgb": [
+    208,
+    95,
+    28
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:resin_brick_wall",
+   "rgb": [
+    208,
+    95,
+    28
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:resin_bricks",
+   "rgb": [
+    208,
+    95,
+    28
+   ]
+  },
+  {
+   "id": "minecraft:rooted_dirt",
+   "rgb": [
+    148,
+    107,
+    82
+   ]
+  },
+  {
+   "id": "minecraft:sand",
+   "rgb": [
+    219,
+    208,
+    164
+   ]
+  },
+  {
+   "id": "minecraft:sandstone",
+   "rgb": [
+    218,
+    206,
+    160
+   ],
+   "top": [
+    224,
+    214,
+    171
+   ],
+   "side": [
+    217,
+    204,
+    158
+   ],
+   "bottom": [
+    216,
+    203,
+    156
+   ]
+  },
+  {
+   "id": "minecraft:sandstone_slab",
+   "rgb": [
+    218,
+    206,
+    160
+   ],
+   "top": [
+    224,
+    214,
+    171
+   ],
+   "side": [
+    217,
+    204,
+    158
+   ],
+   "bottom": [
+    216,
+    203,
+    156
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:sandstone_stairs",
+   "rgb": [
+    218,
+    206,
+    160
+   ],
+   "top": [
+    224,
+    214,
+    171
+   ],
+   "side": [
+    217,
+    204,
+    158
+   ],
+   "bottom": [
+    216,
+    203,
+    156
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:sandstone_wall",
+   "rgb": [
+    217,
+    204,
+    158
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:sculk",
+   "rgb": [
+    13,
+    31,
+    37
+   ]
+  },
+  {
+   "id": "minecraft:sea_lantern",
+   "rgb": [
+    184,
+    206,
+    197
+   ]
+  },
+  {
+   "id": "minecraft:shroomlight",
+   "rgb": [
+    242,
+    157,
+    93
+   ]
+  },
+  {
+   "id": "minecraft:smithing_table",
+   "rgb": [
+    62,
+    42,
+    47
+   ],
+   "top": [
+    58,
+    60,
+    73
+   ],
+   "side": [
+    62,
+    40,
+    43
+   ],
+   "bottom": [
+    66,
+    28,
+    24
+   ]
+  },
+  {
+   "id": "minecraft:smooth_basalt",
+   "rgb": [
+    75,
+    75,
+    79
+   ]
+  },
+  {
+   "id": "minecraft:smooth_quartz",
+   "rgb": [
+    237,
+    230,
+    224
+   ]
+  },
+  {
+   "id": "minecraft:smooth_quartz_slab",
+   "rgb": [
+    237,
+    230,
+    224
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:smooth_quartz_stairs",
+   "rgb": [
+    237,
+    230,
+    224
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:smooth_red_sandstone",
+   "rgb": [
+    182,
+    98,
+    32
+   ]
+  },
+  {
+   "id": "minecraft:smooth_red_sandstone_slab",
+   "rgb": [
+    182,
+    98,
+    32
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:smooth_red_sandstone_stairs",
+   "rgb": [
+    182,
+    98,
+    32
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:smooth_sandstone",
+   "rgb": [
+    224,
+    214,
+    171
+   ]
+  },
+  {
+   "id": "minecraft:smooth_sandstone_slab",
+   "rgb": [
+    224,
+    214,
+    171
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:smooth_sandstone_stairs",
+   "rgb": [
+    224,
+    214,
+    171
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:smooth_stone",
+   "rgb": [
+    160,
+    160,
+    160
+   ]
+  },
+  {
+   "id": "minecraft:smooth_stone_slab",
+   "rgb": [
+    166,
+    166,
+    166
+   ],
+   "top": [
+    160,
+    160,
+    160
+   ],
+   "side": [
+    169,
+    169,
+    169
+   ],
+   "bottom": [
+    160,
+    160,
+    160
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:snow_block",
+   "rgb": [
+    249,
+    254,
+    254
+   ]
+  },
+  {
+   "id": "minecraft:soul_sand",
+   "rgb": [
+    84,
+    64,
+    53
+   ]
+  },
+  {
+   "id": "minecraft:soul_soil",
+   "rgb": [
+    78,
+    59,
+    48
+   ]
+  },
+  {
+   "id": "minecraft:sponge",
+   "rgb": [
+    197,
+    194,
+    75
+   ]
+  },
+  {
+   "id": "minecraft:spruce_button",
+   "rgb": [
+    117,
+    86,
+    49
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:spruce_fence",
+   "rgb": [
+    117,
+    86,
+    49
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:spruce_log",
+   "rgb": [
+    81,
+    58,
+    31
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    111,
+    82,
+    48
+   ],
+   "side": [
+    60,
+    39,
+    18
+   ],
+   "bottom": [
+    111,
+    82,
+    48
+   ]
+  },
+  {
+   "id": "minecraft:spruce_planks",
+   "rgb": [
+    117,
+    86,
+    49
+   ]
+  },
+  {
+   "id": "minecraft:spruce_shelf",
+   "rgb": [
+    105,
+    84,
+    48
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:spruce_slab",
+   "rgb": [
+    117,
+    86,
+    49
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:spruce_stairs",
+   "rgb": [
+    117,
+    86,
+    49
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:spruce_trapdoor",
+   "rgb": [
+    105,
+    80,
+    50
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:spruce_wood",
+   "rgb": [
+    60,
+    39,
+    18
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stone",
+   "rgb": [
+    126,
+    126,
+    126
+   ]
+  },
+  {
+   "id": "minecraft:stone_brick_slab",
+   "rgb": [
+    124,
+    124,
+    124
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:stone_brick_stairs",
+   "rgb": [
+    124,
+    124,
+    124
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:stone_brick_wall",
+   "rgb": [
+    124,
+    124,
+    124
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:stone_bricks",
+   "rgb": [
+    124,
+    124,
+    124
+   ]
+  },
+  {
+   "id": "minecraft:stone_button",
+   "rgb": [
+    126,
+    126,
+    126
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:stone_slab",
+   "rgb": [
+    126,
+    126,
+    126
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:stone_stairs",
+   "rgb": [
+    126,
+    126,
+    126
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:stripped_acacia_log",
+   "rgb": [
+    173,
+    92,
+    57
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    167,
+    91,
+    52
+   ],
+   "side": [
+    175,
+    93,
+    60
+   ],
+   "bottom": [
+    167,
+    91,
+    52
+   ]
+  },
+  {
+   "id": "minecraft:stripped_acacia_wood",
+   "rgb": [
+    175,
+    93,
+    60
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stripped_bamboo_block",
+   "rgb": [
+    192,
+    172,
+    81
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    184,
+    164,
+    77
+   ],
+   "side": [
+    196,
+    175,
+    82
+   ],
+   "bottom": [
+    184,
+    164,
+    77
+   ]
+  },
+  {
+   "id": "minecraft:stripped_birch_log",
+   "rgb": [
+    196,
+    175,
+    118
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    192,
+    173,
+    118
+   ],
+   "side": [
+    197,
+    177,
+    119
+   ],
+   "bottom": [
+    192,
+    173,
+    118
+   ]
+  },
+  {
+   "id": "minecraft:stripped_birch_wood",
+   "rgb": [
+    197,
+    177,
+    119
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stripped_cherry_log",
+   "rgb": [
+    217,
+    153,
+    153
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    221,
+    167,
+    160
+   ],
+   "side": [
+    215,
+    145,
+    149
+   ],
+   "bottom": [
+    221,
+    167,
+    160
+   ]
+  },
+  {
+   "id": "minecraft:stripped_cherry_wood",
+   "rgb": [
+    215,
+    145,
+    149
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stripped_crimson_hyphae",
+   "rgb": [
+    138,
+    58,
+    90
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stripped_crimson_stem",
+   "rgb": [
+    133,
+    57,
+    88
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    123,
+    57,
+    83
+   ],
+   "side": [
+    138,
+    58,
+    90
+   ],
+   "bottom": [
+    123,
+    57,
+    83
+   ]
+  },
+  {
+   "id": "minecraft:stripped_dark_oak_log",
+   "rgb": [
+    71,
+    53,
+    32
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    67,
+    45,
+    23
+   ],
+   "side": [
+    73,
+    57,
+    36
+   ],
+   "bottom": [
+    67,
+    45,
+    23
+   ]
+  },
+  {
+   "id": "minecraft:stripped_dark_oak_wood",
+   "rgb": [
+    73,
+    57,
+    36
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stripped_jungle_log",
+   "rgb": [
+    170,
+    130,
+    85
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    166,
+    124,
+    83
+   ],
+   "side": [
+    172,
+    133,
+    85
+   ],
+   "bottom": [
+    166,
+    124,
+    83
+   ]
+  },
+  {
+   "id": "minecraft:stripped_jungle_wood",
+   "rgb": [
+    172,
+    133,
+    85
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stripped_mangrove_log",
+   "rgb": [
+    116,
+    52,
+    47
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    110,
+    45,
+    44
+   ],
+   "side": [
+    120,
+    55,
+    48
+   ],
+   "bottom": [
+    110,
+    45,
+    44
+   ]
+  },
+  {
+   "id": "minecraft:stripped_mangrove_wood",
+   "rgb": [
+    120,
+    55,
+    48
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stripped_oak_log",
+   "rgb": [
+    173,
+    140,
+    84
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    162,
+    131,
+    79
+   ],
+   "side": [
+    178,
+    145,
+    87
+   ],
+   "bottom": [
+    162,
+    131,
+    79
+   ]
+  },
+  {
+   "id": "minecraft:stripped_oak_wood",
+   "rgb": [
+    178,
+    145,
+    87
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stripped_pale_oak_log",
+   "rgb": [
+    243,
+    235,
+    234
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    236,
+    228,
+    227
+   ],
+   "side": [
+    246,
+    238,
+    237
+   ],
+   "bottom": [
+    236,
+    228,
+    227
+   ]
+  },
+  {
+   "id": "minecraft:stripped_pale_oak_wood",
+   "rgb": [
+    246,
+    238,
+    237
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stripped_poplar_log",
+   "rgb": [
+    161,
+    149,
+    136
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    152,
+    140,
+    130
+   ],
+   "side": [
+    165,
+    153,
+    140
+   ],
+   "bottom": [
+    152,
+    140,
+    130
+   ]
+  },
+  {
+   "id": "minecraft:stripped_poplar_wood",
+   "rgb": [
+    165,
+    153,
+    140
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stripped_spruce_log",
+   "rgb": [
+    116,
+    89,
+    52
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    114,
+    87,
+    51
+   ],
+   "side": [
+    116,
+    90,
+    53
+   ],
+   "bottom": [
+    114,
+    87,
+    51
+   ]
+  },
+  {
+   "id": "minecraft:stripped_spruce_wood",
+   "rgb": [
+    116,
+    90,
+    53
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stripped_warped_hyphae",
+   "rgb": [
+    58,
+    151,
+    148
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:stripped_warped_stem",
+   "rgb": [
+    56,
+    145,
+    142
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    53,
+    131,
+    127
+   ],
+   "side": [
+    58,
+    151,
+    148
+   ],
+   "bottom": [
+    53,
+    131,
+    127
+   ]
+  },
+  {
+   "id": "minecraft:sulfur",
+   "rgb": [
+    190,
+    176,
+    102
+   ]
+  },
+  {
+   "id": "minecraft:sulfur_brick_slab",
+   "rgb": [
+    188,
+    171,
+    92
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:sulfur_brick_stairs",
+   "rgb": [
+    188,
+    171,
+    92
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:sulfur_brick_wall",
+   "rgb": [
+    188,
+    171,
+    92
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:sulfur_bricks",
+   "rgb": [
+    188,
+    171,
+    92
+   ]
+  },
+  {
+   "id": "minecraft:sulfur_slab",
+   "rgb": [
+    190,
+    176,
+    102
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:sulfur_stairs",
+   "rgb": [
+    190,
+    176,
+    102
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:sulfur_wall",
+   "rgb": [
+    190,
+    176,
+    102
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:terracotta",
+   "rgb": [
+    152,
+    94,
+    68
+   ]
+  },
+  {
+   "id": "minecraft:tube_coral_block",
+   "rgb": [
+    51,
+    90,
+    209
+   ]
+  },
+  {
+   "id": "minecraft:tuff",
+   "rgb": [
+    111,
+    111,
+    105
+   ]
+  },
+  {
+   "id": "minecraft:tuff_brick_slab",
+   "rgb": [
+    102,
+    105,
+    98
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:tuff_brick_stairs",
+   "rgb": [
+    102,
+    105,
+    98
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:tuff_brick_wall",
+   "rgb": [
+    102,
+    105,
+    98
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:tuff_bricks",
+   "rgb": [
+    102,
+    105,
+    98
+   ]
+  },
+  {
+   "id": "minecraft:tuff_slab",
+   "rgb": [
+    111,
+    111,
+    105
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:tuff_stairs",
+   "rgb": [
+    111,
+    111,
+    105
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:tuff_wall",
+   "rgb": [
+    111,
+    111,
+    105
+   ],
+   "shape": "wall"
+  },
+  {
+   "id": "minecraft:verdant_froglight",
+   "rgb": [
+    221,
+    239,
+    219
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    231,
+    245,
+    231
+   ],
+   "side": [
+    215,
+    236,
+    213
+   ],
+   "bottom": [
+    231,
+    245,
+    231
+   ]
+  },
+  {
+   "id": "minecraft:warped_button",
+   "rgb": [
+    45,
+    109,
+    104
+   ],
+   "shape": "button"
+  },
+  {
+   "id": "minecraft:warped_fence",
+   "rgb": [
+    45,
+    109,
+    104
+   ],
+   "shape": "fence"
+  },
+  {
+   "id": "minecraft:warped_hyphae",
+   "rgb": [
+    63,
+    69,
+    81
+   ],
+   "properties": {
+    "axis": "y"
+   }
+  },
+  {
+   "id": "minecraft:warped_nylium",
+   "rgb": [
+    81,
+    81,
+    74
+   ],
+   "top": [
+    51,
+    117,
+    104
+   ],
+   "side": [
+    81,
+    76,
+    71
+   ],
+   "bottom": [
+    99,
+    40,
+    40
+   ]
+  },
+  {
+   "id": "minecraft:warped_planks",
+   "rgb": [
+    45,
+    109,
+    104
+   ]
+  },
+  {
+   "id": "minecraft:warped_shelf",
+   "rgb": [
+    52,
+    142,
+    136
+   ],
+   "shape": "shelf"
+  },
+  {
+   "id": "minecraft:warped_slab",
+   "rgb": [
+    45,
+    109,
+    104
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:warped_stairs",
+   "rgb": [
+    45,
+    109,
+    104
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:warped_stem",
+   "rgb": [
+    60,
+    88,
+    94
+   ],
+   "properties": {
+    "axis": "y"
+   },
+   "top": [
+    55,
+    117,
+    115
+   ],
+   "side": [
+    63,
+    69,
+    81
+   ],
+   "bottom": [
+    55,
+    117,
+    115
+   ]
+  },
+  {
+   "id": "minecraft:warped_trapdoor",
+   "rgb": [
+    48,
+    123,
+    116
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:warped_wart_block",
+   "rgb": [
+    23,
+    122,
+    122
+   ]
+  },
+  {
+   "id": "minecraft:waxed_chiseled_copper",
+   "rgb": [
+    187,
+    103,
+    76
+   ]
+  },
+  {
+   "id": "minecraft:waxed_copper_block",
+   "rgb": [
+    194,
+    109,
+    82
+   ]
+  },
+  {
+   "id": "minecraft:waxed_copper_trapdoor",
+   "rgb": [
+    193,
+    108,
+    82
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:waxed_cut_copper",
+   "rgb": [
+    193,
+    109,
+    83
+   ]
+  },
+  {
+   "id": "minecraft:waxed_cut_copper_slab",
+   "rgb": [
+    193,
+    109,
+    83
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:waxed_cut_copper_stairs",
+   "rgb": [
+    193,
+    109,
+    83
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:waxed_exposed_chiseled_copper",
+   "rgb": [
+    158,
+    120,
+    102
+   ]
+  },
+  {
+   "id": "minecraft:waxed_exposed_copper",
+   "rgb": [
+    164,
+    126,
+    105
+   ]
+  },
+  {
+   "id": "minecraft:waxed_exposed_copper_trapdoor",
+   "rgb": [
+    165,
+    126,
+    106
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:waxed_exposed_cut_copper",
+   "rgb": [
+    158,
+    123,
+    103
+   ]
+  },
+  {
+   "id": "minecraft:waxed_exposed_cut_copper_slab",
+   "rgb": [
+    158,
+    123,
+    103
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:waxed_exposed_cut_copper_stairs",
+   "rgb": [
+    158,
+    123,
+    103
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:waxed_oxidized_chiseled_copper",
+   "rgb": [
+    85,
+    165,
+    135
+   ]
+  },
+  {
+   "id": "minecraft:waxed_oxidized_copper",
+   "rgb": [
+    84,
+    165,
+    135
+   ]
+  },
+  {
+   "id": "minecraft:waxed_oxidized_copper_trapdoor",
+   "rgb": [
+    85,
+    164,
+    135
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:waxed_oxidized_cut_copper",
+   "rgb": [
+    82,
+    157,
+    129
+   ]
+  },
+  {
+   "id": "minecraft:waxed_oxidized_cut_copper_slab",
+   "rgb": [
+    82,
+    157,
+    129
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:waxed_oxidized_cut_copper_stairs",
+   "rgb": [
+    82,
+    157,
+    129
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:waxed_weathered_chiseled_copper",
+   "rgb": [
+    106,
+    154,
+    115
+   ]
+  },
+  {
+   "id": "minecraft:waxed_weathered_copper",
+   "rgb": [
+    109,
+    155,
+    113
+   ]
+  },
+  {
+   "id": "minecraft:waxed_weathered_copper_trapdoor",
+   "rgb": [
+    110,
+    155,
+    114
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:waxed_weathered_cut_copper",
+   "rgb": [
+    111,
+    148,
+    110
+   ]
+  },
+  {
+   "id": "minecraft:waxed_weathered_cut_copper_slab",
+   "rgb": [
+    111,
+    148,
+    110
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:waxed_weathered_cut_copper_stairs",
+   "rgb": [
+    111,
+    148,
+    110
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:weathered_chiseled_copper",
+   "rgb": [
+    106,
+    154,
+    115
+   ]
+  },
+  {
+   "id": "minecraft:weathered_copper",
+   "rgb": [
+    109,
+    155,
+    113
+   ]
+  },
+  {
+   "id": "minecraft:weathered_copper_trapdoor",
+   "rgb": [
+    110,
+    155,
+    114
+   ],
+   "shape": "trapdoor"
+  },
+  {
+   "id": "minecraft:weathered_cut_copper",
+   "rgb": [
+    111,
+    148,
+    110
+   ]
+  },
+  {
+   "id": "minecraft:weathered_cut_copper_slab",
+   "rgb": [
+    111,
+    148,
+    110
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:weathered_cut_copper_stairs",
+   "rgb": [
+    111,
+    148,
+    110
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:wet_sponge",
+   "rgb": [
+    173,
+    183,
+    71
+   ]
+  },
+  {
+   "id": "minecraft:white_concrete",
+   "rgb": [
+    207,
+    213,
+    214
+   ]
+  },
+  {
+   "id": "minecraft:white_concrete_powder",
+   "rgb": [
+    226,
+    228,
+    228
+   ]
+  },
+  {
+   "id": "minecraft:white_concrete_slab",
+   "rgb": [
+    207,
+    213,
+    214
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:white_concrete_stairs",
+   "rgb": [
+    207,
+    213,
+    214
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:white_glazed_terracotta",
+   "rgb": [
+    213,
+    219,
+    215
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:white_terracotta",
+   "rgb": [
+    210,
+    178,
+    161
+   ]
+  },
+  {
+   "id": "minecraft:white_wool",
+   "rgb": [
+    234,
+    237,
+    237
+   ]
+  },
+  {
+   "id": "minecraft:white_wool_slab",
+   "rgb": [
+    234,
+    237,
+    237
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:white_wool_stairs",
+   "rgb": [
+    234,
+    237,
+    237
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:yellow_concrete",
+   "rgb": [
+    241,
+    175,
+    21
+   ]
+  },
+  {
+   "id": "minecraft:yellow_concrete_powder",
+   "rgb": [
+    233,
+    199,
+    57
+   ]
+  },
+  {
+   "id": "minecraft:yellow_concrete_slab",
+   "rgb": [
+    241,
+    175,
+    21
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:yellow_concrete_stairs",
+   "rgb": [
+    241,
+    175,
+    21
+   ],
+   "shape": "stairs"
+  },
+  {
+   "id": "minecraft:yellow_glazed_terracotta",
+   "rgb": [
+    237,
+    198,
+    113
+   ],
+   "properties": {
+    "facing": "east"
+   }
+  },
+  {
+   "id": "minecraft:yellow_terracotta",
+   "rgb": [
+    186,
+    133,
+    35
+   ]
+  },
+  {
+   "id": "minecraft:yellow_wool",
+   "rgb": [
+    249,
+    198,
+    41
+   ]
+  },
+  {
+   "id": "minecraft:yellow_wool_slab",
+   "rgb": [
+    249,
+    198,
+    41
+   ],
+   "shape": "slab"
+  },
+  {
+   "id": "minecraft:yellow_wool_stairs",
+   "rgb": [
+    249,
+    198,
+    41
+   ],
+   "shape": "stairs"
+  }
+ ]
+}

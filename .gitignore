@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+*.litematic
+*.preview.png
+!tests/data/*.litematic
+.venv-build/
+Litematicalizer.exe
+installer/
